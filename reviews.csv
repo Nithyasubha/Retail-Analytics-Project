@@ -1,0 +1,301 @@
+review_id,rating,review_text,sentiment
+R1,5,amazing experience,positive
+R2,5,average quality,neutral
+R3,3,amazing experience,positive
+R4,3,poor packaging,negative
+R5,3,worst purchase ever,negative
+R6,2,bad quality and disappointed,negative
+R7,2,poor packaging,negative
+R8,5,very good product,positive
+R9,3,not worth the money,negative
+R10,2,average quality,neutral
+R11,1,excellent service and fast delivery,positive
+R12,5,satisfied with product,positive
+R13,4,excellent service and fast delivery,positive
+R14,5,poor packaging,negative
+R15,4,very good product,positive
+R16,3,poor packaging,negative
+R17,4,not worth the money,negative
+R18,3,worst purchase ever,negative
+R19,1,satisfied with product,positive
+R20,4,not worth the money,negative
+R21,5,average quality,neutral
+R22,3,average quality,neutral
+R23,5,poor packaging,negative
+R24,2,very good product,positive
+R25,3,not worth the money,negative
+R26,4,highly recommended,positive
+R27,3,very good product,positive
+R28,5,worst purchase ever,negative
+R29,1,average quality,neutral
+R30,3,poor packaging,negative
+R31,4,amazing experience,positive
+R32,2,average quality,neutral
+R33,1,satisfied with product,positive
+R34,2,bad quality and disappointed,negative
+R35,3,amazing experience,positive
+R36,5,poor packaging,negative
+R37,5,highly recommended,positive
+R38,4,amazing experience,positive
+R39,5,satisfied with product,positive
+R40,1,very good product,positive
+R41,5,highly recommended,positive
+R42,4,average quality,neutral
+R43,3,highly recommended,positive
+R44,3,not worth the money,negative
+R45,5,satisfied with product,positive
+R46,2,amazing experience,positive
+R47,3,not worth the money,negative
+R48,5,highly recommended,positive
+R49,4,not worth the money,negative
+R50,5,excellent service and fast delivery,positive
+R51,3,satisfied with product,positive
+R52,4,worst purchase ever,negative
+R53,5,very good product,positive
+R54,1,highly recommended,positive
+R55,4,satisfied with product,positive
+R56,1,worst purchase ever,negative
+R57,2,worst purchase ever,negative
+R58,4,poor packaging,negative
+R59,1,not worth the money,negative
+R60,3,worst purchase ever,negative
+R61,3,excellent service and fast delivery,positive
+R62,2,satisfied with product,positive
+R63,4,bad quality and disappointed,negative
+R64,4,bad quality and disappointed,negative
+R65,4,highly recommended,positive
+R66,2,average quality,neutral
+R67,4,not worth the money,negative
+R68,3,average quality,neutral
+R69,1,worst purchase ever,negative
+R70,3,satisfied with product,positive
+R71,3,highly recommended,positive
+R72,1,amazing experience,positive
+R73,3,worst purchase ever,negative
+R74,2,not worth the money,negative
+R75,1,bad quality and disappointed,negative
+R76,3,poor packaging,negative
+R77,5,satisfied with product,positive
+R78,3,very good product,positive
+R79,2,average quality,neutral
+R80,4,highly recommended,positive
+R81,3,average quality,neutral
+R82,4,satisfied with product,positive
+R83,5,average quality,neutral
+R84,3,satisfied with product,positive
+R85,1,average quality,neutral
+R86,4,excellent service and fast delivery,positive
+R87,5,amazing experience,positive
+R88,1,worst purchase ever,negative
+R89,1,worst purchase ever,negative
+R90,1,not worth the money,negative
+R91,1,very good product,positive
+R92,3,very good product,positive
+R93,3,not worth the money,negative
+R94,3,poor packaging,negative
+R95,5,worst purchase ever,negative
+R96,5,poor packaging,negative
+R97,5,satisfied with product,positive
+R98,2,satisfied with product,positive
+R99,5,bad quality and disappointed,negative
+R100,3,average quality,neutral
+R101,3,very good product,positive
+R102,2,bad quality and disappointed,negative
+R103,2,amazing experience,positive
+R104,5,not worth the money,negative
+R105,4,not worth the money,negative
+R106,2,satisfied with product,positive
+R107,1,worst purchase ever,negative
+R108,3,poor packaging,negative
+R109,1,very good product,positive
+R110,3,bad quality and disappointed,negative
+R111,3,poor packaging,negative
+R112,2,bad quality and disappointed,negative
+R113,2,average quality,neutral
+R114,1,amazing experience,positive
+R115,3,amazing experience,positive
+R116,1,poor packaging,negative
+R117,4,poor packaging,negative
+R118,1,poor packaging,negative
+R119,5,bad quality and disappointed,negative
+R120,1,average quality,neutral
+R121,5,excellent service and fast delivery,positive
+R122,5,poor packaging,negative
+R123,5,worst purchase ever,negative
+R124,4,very good product,positive
+R125,1,very good product,positive
+R126,1,bad quality and disappointed,negative
+R127,4,poor packaging,negative
+R128,3,satisfied with product,positive
+R129,2,not worth the money,negative
+R130,1,excellent service and fast delivery,positive
+R131,2,worst purchase ever,negative
+R132,4,average quality,neutral
+R133,3,satisfied with product,positive
+R134,3,amazing experience,positive
+R135,3,satisfied with product,positive
+R136,4,bad quality and disappointed,negative
+R137,5,excellent service and fast delivery,positive
+R138,5,highly recommended,positive
+R139,2,highly recommended,positive
+R140,5,poor packaging,negative
+R141,5,poor packaging,negative
+R142,3,bad quality and disappointed,negative
+R143,3,average quality,neutral
+R144,2,poor packaging,negative
+R145,1,not worth the money,negative
+R146,2,excellent service and fast delivery,positive
+R147,2,bad quality and disappointed,negative
+R148,4,very good product,positive
+R149,4,amazing experience,positive
+R150,2,bad quality and disappointed,negative
+R151,2,bad quality and disappointed,negative
+R152,2,highly recommended,positive
+R153,5,worst purchase ever,negative
+R154,4,average quality,neutral
+R155,2,worst purchase ever,negative
+R156,3,not worth the money,negative
+R157,3,very good product,positive
+R158,5,highly recommended,positive
+R159,5,very good product,positive
+R160,1,not worth the money,negative
+R161,1,worst purchase ever,negative
+R162,1,bad quality and disappointed,negative
+R163,5,poor packaging,negative
+R164,5,poor packaging,negative
+R165,5,satisfied with product,positive
+R166,3,amazing experience,positive
+R167,5,average quality,neutral
+R168,3,not worth the money,negative
+R169,1,amazing experience,positive
+R170,1,average quality,neutral
+R171,1,amazing experience,positive
+R172,2,worst purchase ever,negative
+R173,2,average quality,neutral
+R174,4,worst purchase ever,negative
+R175,4,bad quality and disappointed,negative
+R176,4,highly recommended,positive
+R177,2,worst purchase ever,negative
+R178,2,poor packaging,negative
+R179,4,amazing experience,positive
+R180,4,satisfied with product,positive
+R181,5,excellent service and fast delivery,positive
+R182,4,average quality,neutral
+R183,5,not worth the money,negative
+R184,3,satisfied with product,positive
+R185,2,poor packaging,negative
+R186,4,worst purchase ever,negative
+R187,2,highly recommended,positive
+R188,2,bad quality and disappointed,negative
+R189,2,excellent service and fast delivery,positive
+R190,3,very good product,positive
+R191,1,satisfied with product,positive
+R192,4,highly recommended,positive
+R193,1,very good product,positive
+R194,1,excellent service and fast delivery,positive
+R195,1,not worth the money,negative
+R196,2,not worth the money,negative
+R197,5,amazing experience,positive
+R198,2,excellent service and fast delivery,positive
+R199,2,excellent service and fast delivery,positive
+R200,1,very good product,positive
+R201,2,highly recommended,positive
+R202,1,average quality,neutral
+R203,5,very good product,positive
+R204,4,bad quality and disappointed,negative
+R205,1,not worth the money,negative
+R206,5,not worth the money,negative
+R207,4,amazing experience,positive
+R208,3,bad quality and disappointed,negative
+R209,1,not worth the money,negative
+R210,1,very good product,positive
+R211,3,bad quality and disappointed,negative
+R212,3,very good product,positive
+R213,1,average quality,neutral
+R214,3,average quality,neutral
+R215,2,not worth the money,negative
+R216,4,not worth the money,negative
+R217,4,highly recommended,positive
+R218,4,average quality,neutral
+R219,2,satisfied with product,positive
+R220,3,satisfied with product,positive
+R221,5,amazing experience,positive
+R222,3,average quality,neutral
+R223,1,very good product,positive
+R224,4,very good product,positive
+R225,3,poor packaging,negative
+R226,5,bad quality and disappointed,negative
+R227,1,worst purchase ever,negative
+R228,2,satisfied with product,positive
+R229,2,not worth the money,negative
+R230,5,amazing experience,positive
+R231,1,worst purchase ever,negative
+R232,4,excellent service and fast delivery,positive
+R233,3,amazing experience,positive
+R234,1,excellent service and fast delivery,positive
+R235,2,average quality,neutral
+R236,5,excellent service and fast delivery,positive
+R237,5,excellent service and fast delivery,positive
+R238,3,highly recommended,positive
+R239,5,highly recommended,positive
+R240,5,highly recommended,positive
+R241,1,average quality,neutral
+R242,4,worst purchase ever,negative
+R243,3,amazing experience,positive
+R244,1,amazing experience,positive
+R245,4,not worth the money,negative
+R246,1,highly recommended,positive
+R247,1,average quality,neutral
+R248,5,not worth the money,negative
+R249,4,bad quality and disappointed,negative
+R250,3,not worth the money,negative
+R251,3,worst purchase ever,negative
+R252,4,satisfied with product,positive
+R253,5,excellent service and fast delivery,positive
+R254,2,highly recommended,positive
+R255,1,satisfied with product,positive
+R256,5,not worth the money,negative
+R257,4,average quality,neutral
+R258,1,excellent service and fast delivery,positive
+R259,3,amazing experience,positive
+R260,2,very good product,positive
+R261,3,excellent service and fast delivery,positive
+R262,4,worst purchase ever,negative
+R263,1,worst purchase ever,negative
+R264,4,not worth the money,negative
+R265,1,bad quality and disappointed,negative
+R266,5,worst purchase ever,negative
+R267,2,worst purchase ever,negative
+R268,5,average quality,neutral
+R269,5,not worth the money,negative
+R270,4,excellent service and fast delivery,positive
+R271,2,bad quality and disappointed,negative
+R272,1,satisfied with product,positive
+R273,1,very good product,positive
+R274,3,highly recommended,positive
+R275,1,amazing experience,positive
+R276,4,worst purchase ever,negative
+R277,5,not worth the money,negative
+R278,5,highly recommended,positive
+R279,5,amazing experience,positive
+R280,2,amazing experience,positive
+R281,1,satisfied with product,positive
+R282,4,satisfied with product,positive
+R283,2,satisfied with product,positive
+R284,3,poor packaging,negative
+R285,4,poor packaging,negative
+R286,4,amazing experience,positive
+R287,4,satisfied with product,positive
+R288,5,average quality,neutral
+R289,4,worst purchase ever,negative
+R290,1,highly recommended,positive
+R291,4,highly recommended,positive
+R292,5,poor packaging,negative
+R293,4,amazing experience,positive
+R294,3,not worth the money,negative
+R295,3,excellent service and fast delivery,positive
+R296,5,excellent service and fast delivery,positive
+R297,1,poor packaging,negative
+R298,1,not worth the money,negative
+R299,2,poor packaging,negative
+R300,5,excellent service and fast delivery,positive
